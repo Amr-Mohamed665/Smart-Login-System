@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+
+    <!--^ MAIN FONT  -->
+
+    <!--? Font Awesome  stylesheet -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+
+    <!--~ BootStrap  Stylesheet -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+
+    <!--^ Main Stylesheet -->
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <!--& Media Query stylesheet -->
+    <link rel="stylesheet" href="./css/media.css" />
+  </head>
+  <body>
+    <div class="container my-5 text-center">
+      <h1 class="mt-2">Smart Login System</h1>
+      <div>
+        <input
+          class="form-control text-white my-3"
+          type="email"
+          id="email"
+          placeholder="Enter your email"
+        />
+      </div>
+      <div>
+        <input
+          class="my-3 form-control text-white"
+          type="password"
+          id="password"
+          placeholder="Enter your password"
+        />
+      </div>
+      <p class="text-danger" id="error"></p>
+      <button class="bton form-control mt-4" id="loginBtn">Login</button>
+      <p class="text-white mt-2">
+        Don’t have an account?
+        <a class="text-white" href="signup.html"> Sign Up </a>
+      </p>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+  </body>
+</html>

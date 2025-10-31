@@ -1,0 +1,82 @@
+.container {
+  border: #24353f solid 2px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.9);
+  width: 800px;
+  padding: 30px;
+}
+
+body {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 400;
+
+  background-color: #24353f;
+}
+
+h1,
+h2 {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 500;
+  color: #17a2b8;
+}
+
+h3 {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 400;
+  padding-top: 8px;
+  font-size: 22px;
+}
+
+.bg-main {
+  background-color: var(--main-color);
+}
+
+.form-control::placeholder {
+  color: #fff;
+}
+
+.form-control {
+  --bs-body-bg: #24353f;
+}
+
+.form-control:focus {
+  border-color: #17a2b8;
+  color: #fff;
+  box-shadow: none;
+}
+
+.bton {
+  color: #17a2b8;
+  background-color: transparent;
+  border-color: #17a2b8;
+}
+
+.bton:focus {
+  border-color: #17a2b8;
+  color: white;
+}
+
+.bton:hover {
+  background-color: #17a2b8;
+  color: #fff;
+}
+
+.welcomemessage {
+  margin-top: 230px;
+}
+
+.container-fluid {
+  border: #24353f solid 2px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.9);
+  height: 60px;
+}
+
+.logoutbutton {
+  width: 100px;
+}
+
+a {
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
